@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ferncoast.dev — Fern Coast</title>
+<meta name="description" content="Vector-drawn wallpapers and colour schemes. Mint light on near-black water.">
+<link rel="icon" href="wallpapers/fern-coast-last-light-4k.png">
+<style>
+  :root{
+    --ink:#c6fced;          /* mint — identity foreground, never white */
+    --accent:#ff7f7f;       /* salmon — identity accent */
+    --ground:#03070a;
+    --panel:#051015;
+    --line:#0a2126;
+    --dim:#79a9a4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--ground);color:var(--ink);
+    font:16px/1.6 ui-sans-serif,-apple-system,"DejaVu Sans",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(198,252,237,.25)}
+  a:hover{border-bottom-color:var(--accent);color:#e2fff9}
+
+  .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;
+    background:#03070a url("wallpapers/fern-coast-last-light-4k.png") center/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,rgba(3,7,10,.72) 0%,rgba(3,7,10,.18) 48%,rgba(3,7,10,0) 72%),
+               linear-gradient(180deg,rgba(3,7,10,.78) 0%,rgba(3,7,10,.12) 45%,rgba(3,7,10,.94) 100%)}
+  .hero-inner{position:relative;z-index:1;padding:clamp(24px,5vw,72px);max-width:1100px;
+    background:radial-gradient(130% 130% at 0% 100%,rgba(3,7,10,.88) 0%,rgba(3,7,10,.55) 45%,rgba(3,7,10,0) 72%)}
+  .kicker{font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--accent);margin:0 0 1.1rem}
+  h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;letter-spacing:.02em;margin:0;font-weight:700}
+  .sub{color:#a8d8d2;margin:.9rem 0 0;font-size:clamp(1rem,2.4vw,1.2rem);max-width:32ch;
+    text-shadow:0 1px 14px rgba(3,7,10,.95),0 0 2px rgba(3,7,10,.9)}
+
+  section{padding:clamp(48px,8vw,96px) clamp(24px,5vw,72px);max-width:1100px;margin:0 auto}
+  h2{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin:0 0 1.4rem;font-weight:600}
+
+  .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:22px}
+  .card h3{margin:0 0 .5rem;font-size:1.06rem;font-weight:600}
+  .card p{margin:0 0 1rem;color:var(--dim);font-size:.94rem}
+  .card .go{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:0}
+
+  .swatch{display:grid;grid-template-columns:repeat(8,1fr);height:52px;border-radius:3px;overflow:hidden;
+    border:1px solid var(--line)}
+  .swatch span{display:block}
+  .cap{color:var(--dim);font-size:.8rem;margin:.7rem 0 0;letter-spacing:.06em}
+
+  footer{border-top:1px solid var(--line);padding:34px clamp(24px,5vw,72px);color:var(--dim);font-size:.86rem}
+  footer a{color:var(--dim)}
+  @media (max-width:560px){.swatch{grid-template-columns:repeat(4,1fr);height:88px}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <p class="kicker">ferncoast.dev · studio</p>
+    <h1>Fern Coast</h1>
+    <p class="sub">Wallpapers and colour schemes drawn as vectors — mint light on
+      near-black water. Hand-authored, not generated, so every size is a real
+      render and no AI disclosure travels with it.</p>
+  </div>
+</div>
+
+<section>
+  <h2>Three things</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>The wallpaper pack</h3>
+      <p>Ten quiet seascapes, four palettes, at 4K, phone and 300&nbsp;dpi print.</p>
+      <a class="go" href="https://www.etsy.com/shop/ferncoast">Etsy →</a>
+    </div>
+    <div class="card">
+      <h3>The colour scheme</h3>
+      <p>base16, free, with a contrast report and two wallpapers to go with it.</p>
+      <a class="go" href="https://github.com/">GitHub →</a>
+    </div>
+    <div class="card">
+      <h3>Custom desktops</h3>
+      <p>i3 or MATE, keyboard-driven, matched to the palette, with an install script.</p>
+      <a class="go" href="mailto:hello@ferncoast.dev?subject=Desktop%20setup">Email →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>The palette</h2>
+  <div class="swatch" aria-label="Fern Coast base16 palette">
+    <span style="background:#03070a"></span><span style="background:#051015"></span>
+    <span style="background:#0a2126"></span><span style="background:#406a63"></span>
+    <span style="background:#79a9a4"></span><span style="background:#c6fced"></span>
+    <span style="background:#e2fff9"></span><span style="background:#f2fffd"></span>
+    <span style="background:#ff7f7f"></span><span style="background:#ffa87f"></span>
+    <span style="background:#f2d98a"></span><span style="background:#8fe0b4"></span>
+    <span style="background:#7fd6d0"></span><span style="background:#8fb8f0"></span>
+    <span style="background:#c6a8f0"></span><span style="background:#c08560"></span>
+  </div>
+  <p class="cap">16 slots, every accent clears WCAG AA on all three surfaces. Free to use, MIT.</p>
+</section>
+
+<footer>
+  <p>Fern Coast · <a href="mailto:hello@ferncoast.dev">hello@ferncoast.dev</a> ·
+     art is original vector work by the studio, drawn rather than generated.</p>
+</footer>
+
+</body>
+</html>

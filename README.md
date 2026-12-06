@@ -63,7 +63,7 @@ Two files, free, personal use:
 | `wallpapers/fern-coast-last-light-phone.png` | 1440 × 3120 |
 
 The full set — ten designs in four palettes, at 4K, phone and 300 dpi print — is
-the pack: **https://ferncoast.studio** (store link to be filled in when the shop
+the pack: **https://ferncoast.dev** (store link to be filled in when the shop
 opens).
 
 ## How the art is made
