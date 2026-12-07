@@ -1,7 +1,7 @@
 system: "base16"
 name: "Fern Coast"
 slug: "fern-coast"
-author: "Fern Coast <hello@ferncoast.studio>"
+author: "Fern Coast <hello@ferncoast.dev>"
 description: "Mint light on near-black water: the Fern Coast palette, taken from the low sun and the flat sea."
 variant: "dark"
 palette:
