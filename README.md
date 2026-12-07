@@ -32,6 +32,12 @@ it (3.33 / 3.17 / 2.75). Comments are meant to recede; pushing them to AA would
 put them within reach of the foreground and flatten the ladder. This is the
 convention nearly every base16 scheme follows, stated here rather than hidden.
 
+The table above is not hand-typed. `scripts/check_contrast.py` recomputes every
+ratio from `scheme/fern-coast.yaml` and fails CI if the numbers here, the quoted
+base03 values, the site's swatch strip, or its `--ink` / `--accent` / `--ground`
+variables drift from the scheme. Run it locally with `python3
+scripts/check_contrast.py`.
+
 ## Install
 
 The scheme is the [Tinted Theming](https://github.com/tinted-theming) base16 spec,
@@ -63,8 +69,8 @@ Two files, free, personal use:
 | `wallpapers/fern-coast-last-light-phone.png` | 1440 × 3120 |
 
 The full set — ten designs in four palettes, at 4K, phone and 300 dpi print — is
-the pack: **https://ferncoast.dev** (store link to be filled in when the shop
-opens).
+the pack: **https://ferncoast.dev**. It is not on sale yet; when the shop opens,
+the link lands on the site's pack card and here.
 
 ## How the art is made
 

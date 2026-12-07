@@ -1,0 +1,27 @@
+name: contrast
+
+# The README claims every accent clears WCAG AA on all three surfaces, that
+# base03 is the single documented exception, and that the site's colours match
+# the scheme. Those claims are cheap to make and easy to break, so this job
+# recomputes them from scheme/fern-coast.yaml on every push.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  claims:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recompute the palette's contrast claims
+        run: python3 scripts/check_contrast.py
